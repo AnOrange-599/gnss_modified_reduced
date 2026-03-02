@@ -1,0 +1,81 @@
+# ===================== 通用编译/构建文件 =====================
+# CMake相关（核心编译文件）
+build/
+devel/
+install/
+cmake-build-debug/
+cmake-build-release/
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+Makefile
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+*.cmake
+# C/C++编译产物
+*.o
+*.so
+*.so.*
+*.a
+*.la
+*.lo
+*.obj
+*.dll
+*.exe
+*.out
+*.gch
+*.pch
+# 编译临时文件
+.deps/
+.libs/
+*.swp
+*.swo
+*~
+.#*
+.DS_Store
+.idea/
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# ===================== ROS专属文件 =====================
+# ROS构建/运行文件
+CATKIN_IGNORE
+.catkin_workspace
+.catkin_make.cache
+*.rosinstall
+# ROS日志/核心转储
+*.log
+*.core
+*.core.*
+rosout.log
+rosout-*.log
+# ROS bag文件（你的output目录有bag，需忽略）
+*.bag
+*.orig.bag
+
+# ===================== 项目专属文件（适配你的目录） =====================
+# output目录下的所有输出数据（只保留目录结构，忽略文件）
+output/*
+!output/Image/  # 如需保留Image目录结构，取消注释；若连目录都忽略则删除这行
+output/Image/*
+# data目录（若为本地测试数据，忽略）
+data/*
+# Docker构建产物（若不需要上传镜像/构建缓存）
+docker/.dockerignore
+docker/build/
+docker/*.tar
+docker/*.img
+# RINEX/CSV等输出文件（你的output里有这些）
+*.csv
+*.nav
+*.obs
+*.pos
+# 视频/图片文件
+*.mp4
+*.jpg
+*.png
+*.gif
