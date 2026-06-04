@@ -1,5 +1,7 @@
 # gnss_modified
 
+[] 2026年6月4日，为了参加比赛，暂时删掉了部分代码，后续会恢复。
+
 ## 1. 原项目gnss_comm简介
 本项目基于 HKUST-Aerial-Robotics 开源的 gnss_modified 改写，原项目提供GNSS原始观测数据处理的基础定义与工具函数，部分依赖RTKLIB，适配ROS Kinetic环境。原作者：CAO Shaozu (shaozu.cao AT gmail.com)
 
